@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<!-- saved from url=(0070)file:///C:/Users/Deelaka/OneDrive/Desktop/!DOCTYPE%20html.html#contact -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Yosha Design LTD</title>
+
+    <!-- AOS Animation Library -->
+    <link href="./About Us - Yosha Design LTD_files/aos.css" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <script src="./About Us - Yosha Design LTD_files/4e5a27dfd5.js.download" crossorigin="anonymous"></script>
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6; color: #333; background: #f8f9fa;
+            scroll-behavior: smooth;
+        }
+        a { text-decoration: none; color: inherit; }
+
+        /* ------------------------
+           HEADER (TRANSPARENT + STICKY)
+        ------------------------*/
+        header {
+            position: fixed;
+            top: 0; left: 0; width: 100%;
+            padding: 20px 40px;
+            z-index: 999;
+            display: flex; justify-content: space-between; align-items: center;
+            transition: 0.4s;
+        }
+        header.transparent { background: transparent; }
+        header.scrolled {
+            background: rgba(255, 255, 255, 0.97);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        .nav-logo { font-size: 1.4em; font-weight: 700; color: white; }
+        header.scrolled .nav-logo { color: #333; }
+
+        nav ul {
+            display: flex; gap: 25px; list-style: none;
+        }
+        nav a {
+            color: white; font-weight: 500; font-size: 1.05em;
+            transition: 0.3s;
+        }
+        header.scrolled nav a { color: #333; }
+
+        nav a:hover { color: #667eea; }
+
+        /* ------------------------
+           HERO
+        ------------------------*/
+        .hero {
+            background: linear-gradient(rgba(102, 126, 234, 0.45), rgba(118, 75, 162, 0.45)),
+            url('https://i.ibb.co/cc3pRcxJ/Cover-2.jpg');
+            background-size: cover; background-position: center;
+            padding: 20px 20px; text-align: center; color: white;
+        }
+        .hero img {
+    width: 250px;
+    margin-bottom: 20px;
+}
+
+
+        .hero h1 {
+            font-size: 3em; margin-bottom: 12px;
+            text-shadow: 0 3px 20px rgba(0,0,0,0.3);
+        }
+
+        .hero p { font-size: 1.25em; max-width: 800px; margin: 0 auto; }
+
+        /* ------------------------ */
+        .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+        .section {
+            background: white; padding: 50px; margin: 40px 0;
+            border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+        .section h2 {
+            font-size: 2.2em; color: #667eea;
+            margin-bottom: 20px; padding-bottom: 10px;
+            border-bottom: 3px solid #764ba2;
+        }
+        .intro-text { font-size: 1.15em; margin-bottom: 18px; color: #555; }
+
+        /* Grids */
+        .values-grid, .recent-projects-grid, .teams-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px; margin-top: 30px;
+        }
+
+        .value-card, .team-card, .project-card {
+            background: #f8f9fa;
+            padding: 20px; border-radius: 10px;
+            border-left: 4px solid #667eea;
+        }
+
+        .project-card img {
+            width: 100%; height: 180px; object-fit: cover;
+            margin-bottom: 12px; border-radius: 8px;
+        }
+
+        /* Stats */
+        .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+        .stat-card {
+            padding: 30px; border-radius: 10px;
+            background: linear-gradient(135deg, #667eea15, #764ba215);
+            text-align: center;
+        }
+        .stat-number { font-size: 3em; font-weight: bold; color: #667eea; }
+
+        /* CTA */
+        .cta-section {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            padding: 60px; border-radius: 12px;
+            text-align: center; color: white;
+        }
+        .cta-button {
+            display: inline-block; margin: 10px;
+            padding: 15px 40px; background: white; color: #667eea;
+            border-radius: 50px; font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            background: #111; color: #eee; padding: 40px 20px;
+            text-align: center; margin-top: 40px;
+        }
+        .footer-socials {
+            margin: 20px 0; display: flex; justify-content: center; gap: 20px;
+        }
+        .footer-socials a { font-size: 1.8em; color: white; transition: 0.3s; }
+        .footer-socials a:hover { color: #667eea; }
+
+        @media(max-width: 768px){
+            header { padding: 10px 20px; }
+            .hero h1 { font-size: 2.3em; }
+        }
+    </style>
+</head>
+
+<body data-aos-easing="ease" data-aos-duration="900" data-aos-delay="0">
+
+<!-- HEADER -->
+<header class="transparent scrolled" id="header">
+    <div class="nav-logo">Yosha Design</div>
+    <nav>
+        <ul>
+            <li><a href="file:///C:/Users/Deelaka/OneDrive/Desktop/!DOCTYPE%20html.html#who">About</a></li>
+            <li><a href="file:///C:/Users/Deelaka/OneDrive/Desktop/!DOCTYPE%20html.html#projects">Projects</a></li>
+            <li><a href="file:///C:/Users/Deelaka/OneDrive/Desktop/!DOCTYPE%20html.html#mission">Mission</a></li>
+            <li><a href="file:///C:/Users/Deelaka/OneDrive/Desktop/!DOCTYPE%20html.html#areas">Areas</a></li>
+            <li><a href="file:///C:/Users/Deelaka/OneDrive/Desktop/!DOCTYPE%20html.html#teams">Team</a></li>
+            <li><a href="file:///C:/Users/Deelaka/OneDrive/Desktop/!DOCTYPE%20html.html#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+    <img src="./About Us - Yosha Design LTD_files/Yosha-Design-Logo.png">
+    <h1>Building Excellence Since 2017</h1>
+    <p>Delivering planning, architectural and construction solutions across London and the South East</p>
+</div>
+
+<div class="container">
+
+<!-- WHO WE ARE -->
+<div class="section aos-init aos-animate" id="who" data-aos="fade-up">
+    <h2>Who We Are</h2>
+
+    <p class="intro-text">
+        Building Your Vision, Shaping Tomorrow.
+        Since 2017, Yosha Design has been transforming spaces and exceeding expectations across London and the South East. 
+        We're not just another construction and design company — we are your dedicated partner in bringing architectural ideas to life with precision, speed, and creativity.
+    </p>
+
+    <p class="intro-text">
+        Quality. Speed. Innovation.  
+        These three pillars define everything we do. Our approach blends cutting-edge construction techniques with meticulous attention to detail, ensuring every project meets the highest standards without unnecessary delays. 
+        Whether you're planning an extension, a commercial fit-out, a full renovation or a complete new-build, we deliver excellence at every stage.
+    </p>
+
+    <p class="intro-text">
+        <strong>Commercial &amp; Residential Construction</strong><br>
+        From modern commercial developments to beautifully crafted residential homes, our diverse portfolio reflects our versatility and industry expertise. 
+        Every project — regardless of its scale — receives the same dedication, care, and craftsmanship.
+    </p>
+
+    <p class="intro-text">
+        <strong>Precision Electrical Installation</strong><br>
+        Safety and reliability are at the core of our electrical engineering services. 
+        All installations adhere to the latest UK standards and regulations, ensuring long-lasting performance and total peace of mind.
+    </p>
+
+    <p class="intro-text">
+        <strong>Complete Building Solutions</strong><br>
+        We take pride in delivering refined building completion and finishing services. 
+        From the foundation to the final touches, our goal is to transform structures into fully polished, inspiring spaces.
+    </p>
+
+    <p class="intro-text">
+        <strong>We Are Just For You</strong><br>
+        This isn’t just our motto — it's our promise.  
+        Your goals become our goals. Your vision drives our innovation.  
+        We listen, adapt, and deliver solutions tailored specifically to your needs, because your satisfaction is the true measure of our success.
+    </p>
+
+    <p class="intro-text">
+        <strong>Building Sustainably, Thinking Ahead</strong><br>
+        We’re committed to delivering long-lasting value through environmentally responsible construction methods.  
+        Through innovation, research and development, we continually improve materials, processes, and design approaches to build not just for today, but for tomorrow.
+    </p>
+
+    <p class="intro-text">
+        <strong>Your Trusted Partner Since 2017</strong><br>
+        With a skilled and passionate team, we’ve built our reputation one successful project at a time.  
+        When you choose Yosha Design, you’re choosing reliability, expertise and a partner who’s fully invested in your project’s success.
+    </p>
+
+    <p class="intro-text">
+        Ready to start your next project?  
+        Let’s build something extraordinary together.
+    </p>
+</div>
+
+
+<!-- RECENT PROJECTS -->
+<div class="section aos-init aos-animate" id="projects" data-aos="fade-up">
+    <h2>Recent Projects</h2>
+
+    <div class="recent-projects-grid">
+        <div class="project-card">
+            <img src="./About Us - Yosha Design LTD_files/house1.jpg">
+            <h3>28 Malvern Close, Mitcham</h3>
+            <p>Rear extension &amp; full renovation including structural works, new roofing and internal reconfiguration.</p>
+        </div>
+
+        <div class="project-card">
+            <img src="./About Us - Yosha Design LTD_files/house2.jpg">
+            <h3>26 Pemdevon Road, Croydon (HMO Conversion)</h3>
+            <p>Planning, fire safety upgrades, layout redesign and full construction works.</p>
+        </div>
+
+        <div class="project-card">
+            <img src="./About Us - Yosha Design LTD_files/supermarket.jpg">
+            <h3>Yosha Interior Hub – Sutton</h3>
+            <p>Commercial shop design, signage, branding and complete interior fit-out.</p>
+        </div>
+    </div>
+</div>
+
+<!-- MISSION & VISION -->
+<div class="section aos-init aos-animate" id="mission" data-aos="fade-up">
+    <h2>Our Mission &amp; Vision</h2>
+
+    <div class="values-grid">
+        <div class="value-card">
+            <h3>Mission</h3>
+            <p>
+                To deliver unparalleled customer satisfaction through high-quality construction, rapid execution,
+                innovative engineering solutions and sustainable practices that lead the industry forward.
+            </p>
+        </div>
+
+        <div class="value-card">
+            <h3>Vision</h3>
+            <p>
+                To continuously invest in research and development, propelling the industry forward while providing our
+                clients with rapid, reliable and superior service.
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- BY THE NUMBERS -->
+<div class="section aos-init" data-aos="fade-up">
+    <h2>By the Numbers</h2>
+
+    <div class="stats-grid">
+        <div class="stat-card"><span class="stat-number">500+</span> Projects Completed</div>
+	<div class="stat-card"><span class="stat-number">100+</span> Successfully Planning Applications</div>
+        <div class="stat-card"><span class="stat-number">20</span> Active Projects</div>
+	<div class="stat-card"><span class="stat-number">8</span> Interior Projects</div>
+        <div class="stat-card"><span class="stat-number">10</span> In Planning</div>
+        <div class="stat-card"><span class="stat-number">8+</span> Years Experience</div>
+    </div>
+</div>
+
+<!-- AREAS WE SERVE -->
+<div class="section aos-init" id="areas" data-aos="fade-up">
+    <h2>Areas We Serve</h2>
+
+    <p class="intro-text">
+        Proudly serving communities across London and beyond. Our local expertise ensures smooth project delivery across:
+    </p>
+
+    <div class="values-grid">
+        <div class="value-card"><h3>📍 Croydon</h3><p>Extensive residential &amp; commercial portfolio.</p></div>
+        <div class="value-card"><h3>📍 Sutton</h3><p>Quality construction &amp; renovation projects.</p></div>
+        <div class="value-card"><h3>📍 Merton</h3><p>Serving Wimbledon, Mitcham &amp; surrounding areas.</p></div>
+        <div class="value-card"><h3>📍 Bexleyheath</h3><p>Innovative design &amp; construction excellence.</p></div>
+        <div class="value-card"><h3>📍 Kingston</h3><p>Transforming homes with precision &amp; care.</p></div>
+        <div class="value-card"><h3>📍 Central London</h3><p>Specialised experience in urban projects.</p></div>
+        <div class="value-card"><h3>📍 Birmingham</h3><p>Expanding our reach across the Midlands.</p></div>
+        <div class="value-card"><h3>📍 Woking</h3><p>Reliable construction services across Surrey.</p></div>
+        <div class="value-card"><h3>📍 Epsom</h3><p>Extensive residential &amp; commercial portfolio.</p></div>
+    </div>
+</div>
+
+<!-- OUR EXPERT TEAMS -->
+<div class="section aos-init" id="teams" data-aos="fade-up">
+    <h2>Our Expert Teams</h2>
+
+    <p class="intro-text">
+        Behind every successful project is a specialised team working in harmony:
+    </p>
+
+    <div class="teams-grid">
+	<div class="team-card"><h3>Design Team</h3><p>Architects and Interior designers to bring creativity to your project with problem-solving.</p></div>
+        <div class="team-card"><h3>Engineering Design</h3><p>Technical drawings, specifications &amp; regulations.</p></div>
+        <div class="team-card"><h3>Construction</h3><p>Skilled professionals delivering every build stage.</p></div>
+	<div class="team-card"><h3>Project Managers</h3><p>Coordinating timelines, resources, and stakeholders to ensure seamless project delivery.</p></div>
+        <div class="team-card"><h3>Human Resources</h3><p>Recruiting talent &amp; ensuring safe operations.</p></div>
+        <div class="team-card"><h3>Finance</h3><p>Budget control &amp; financial planning.</p></div>
+        <div class="team-card"><h3>Administration</h3><p>Providing operational and client support.</p></div>
+        <div class="team-card"><h3>Legislation</h3><p>Managing legal compliance &amp; documentation.</p></div>
+	<div class="team-card"><h3>Property Maintenance Team</h3><p>Ongoing maintenance and responsive repairs to protect your investment long-term.</p></div>
+    </div>
+</div>
+
+<!-- JOIN OUR TEAM -->
+<div class="section aos-init" data-aos="fade-up">
+    <h2>Join Our Growing Team</h2>
+
+    <p class="intro-text">
+        We're always looking for talented individuals who share our passion for excellence.
+        Our teams specialise in structural, civil, computing and electrical engineering.
+    </p>
+
+    <p class="intro-text">
+        Our trainee and graduate programmes help shape the next generation of design and construction professionals.
+        Join us and be part of projects that shape the future.
+    </p>
+</div>
+
+<!-- CTA -->
+<div class="cta-section aos-init" data-aos="zoom-in">
+    <h2>Ready to Start Your Project?</h2>
+    <p>Get in touch for a free consultation.</p>
+    <a href="mailto:admin@yoshadesign.co.uk" class="cta-button">Email Us</a>
+    <a href="tel:07863631778" class="cta-button">Call Now</a>
+</div>
+
+<!-- CONTACT -->
+<div class="section aos-init" id="contact" data-aos="fade-up">
+    <h2>Contact Information</h2>
+    <p><strong>Email:</strong> admin@yoshadesign.co.uk</p>
+    <p><strong>Phone:</strong> 07863 631778</p>
+    <p><strong>Address:</strong> 401 London Road, Mitcham, Surrey CR4 4BG</p>
+    <p><strong>Service Area:</strong> London &amp; South East England</p>
+</div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2025 Yosha Design LTD – All Rights Reserved</p>
+
+    <div class="footer-socials">
+        <a href="file:///C:/Users/Deelaka/OneDrive/Desktop/!DOCTYPE%20html.html#"><i class="fab fa-facebook-square"></i></a>
+        <a href="file:///C:/Users/Deelaka/OneDrive/Desktop/!DOCTYPE%20html.html#"><i class="fab fa-instagram-square"></i></a>
+        <a href="file:///C:/Users/Deelaka/OneDrive/Desktop/!DOCTYPE%20html.html#"><i class="fab fa-linkedin"></i></a>
+        <a href="https://wa.me/447863631778"><i class="fab fa-whatsapp-square"></i></a>
+        <a href="tel:07863631778"><i class="fas fa-phone-square"></i></a>
+        <a href="mailto:admin@yoshadesign.co.uk"><i class="fas fa-envelope-square"></i></a>
+    </div>
+
+    <p>Designed &amp; Developed by Yosha Design LTD</p>
+</footer>
+
+<!-- AOS Script -->
+<script src="./About Us - Yosha Design LTD_files/aos.js.download"></script>
+<script>
+    AOS.init({ duration: 900, once: true });
+
+    // HEADER SCROLL EFFECT
+    const header = document.getElementById("header");
+    window.addEventListener("scroll", () => {
+        if (window.scrollY > 80) {
+            header.classList.add("scrolled");
+        } else {
+            header.classList.remove("scrolled");
+        }
+    });
+</script>
+
+
+
+</body></html>
